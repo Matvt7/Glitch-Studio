@@ -4,7 +4,7 @@
 
 Glitch Studio is a local-first glitch editor. It pushes images toward harsh digital damage: pixel sorting, datamosh, broken channels, torn rows, ink bursts, halftones and more. Effects are stacked on layers, combined by seed, and rendered on export at full resolution.
 
-**Live demo:** <https://glitch-studio-snmf2o.freebuff.site>
+**Live demo:** <https://matvt7.github.io/Glitch-Studio/>
 
 ![Glitch Studio editor with the Apollo 11 demo image](docs/screenshots/editor.png)
 
@@ -53,7 +53,7 @@ Shortcuts are ignored while you type in an input.
 
 ## Use it online
 
-Open the live demo: <https://glitch-studio-snmf2o.freebuff.site>
+Open the live demo: <https://matvt7.github.io/Glitch-Studio/>
 
 The demo image (Apollo 11, NASA) loads automatically with the *Cobalt Ruin* preset. Drop your own PNG, JPG or WebP on the stage at any time.
 
